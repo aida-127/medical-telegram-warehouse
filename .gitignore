@@ -80,3 +80,10 @@ config.yaml
 secrets/
 credentials.json
 service_account.json
+
+# Test outputs
+test_*.jpg
+test_*.png
+thumb_*
+watermarked_*
+resized_*
